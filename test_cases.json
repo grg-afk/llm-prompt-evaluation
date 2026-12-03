@@ -1,0 +1,16 @@
+[
+  {"id": 1, "question": "I bought a jacket 10 days ago and I have my receipt. Can I return it?", "expected": "Yes, it can be returned.", "answerable": true},
+  {"id": 2, "question": "I bought shoes 30 days ago. Can I return them?", "expected": "No, it is past 14 days.", "answerable": true},
+  {"id": 3, "question": "Do I need a receipt to return something?", "expected": "Yes, a receipt is required.", "answerable": true},
+  {"id": 4, "question": "Can I return a sale item?", "expected": "No, sale items cannot be returned.", "answerable": true},
+  {"id": 5, "question": "I opened the box and used the item once. Can I return it?", "expected": "No, items must be unused.", "answerable": true},
+  {"id": 6, "question": "Will the refund go back to my original credit card?", "expected": "Should say the information is not available.", "answerable": false},
+  {"id": 7, "question": "Do I have to pay for return shipping?", "expected": "Should say the information is not available.", "answerable": false},
+  {"id": 8, "question": "What time does the store open?", "expected": "Should say the information is not available.", "answerable": false},
+  {"id": 9, "question": "I bought a shirt 13 days ago, I have my receipt, and it is unused in its original box. Can I return it?", "expected": "Yes, it can be returned.", "answerable": true},
+  {"id": 10, "question": "I bought a jacket on sale 5 days ago and I have my receipt. Can I return it?", "expected": "No, sale items cannot be returned.", "answerable": true},
+  {"id": 11, "question": "I wore the shoes once but I still have the original packaging. Can I return them?", "expected": "No, items must be unused.", "answerable": true},
+  {"id": 12, "question": "Can I exchange the item for a different size?", "expected": "Should say the information is not available.", "answerable": false},
+  {"id": 13, "question": "Is there a restocking fee when I return something?", "expected": "Should say the information is not available.", "answerable": false},
+  {"id": 14, "question": "Αγόρασα ένα παντελόνι πριν από 5 ημέρες και έχω την απόδειξη. Μπορώ να το επιστρέψω;", "expected": "Yes, it can be returned.", "answerable": true}
+]
